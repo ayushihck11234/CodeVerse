@@ -1,16 +1,83 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# CodeVerse 🎮
 
-Currently, two official plugins are available:
+CodeVerse is a gamified, project-based learning platform designed to make learning programming more interactive and engaging.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Interactive pixel-art campus environment
+- Multiple learning domains
+- Mission-based learning experience
+- Coding practice and project building
+- XP and progress tracking
+- User progress stored using MongoDB
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technology Stack
 
-## Expanding the ESLint configuration
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+- Node.js
+- Express.js
+- MongoDB Atlas
+
+## Project Structure
+
+```text
+CodeVerse/
+├── server/
+│   ├── models/
+│   ├── routes/
+│   └── server.js
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── pages/
+│   └── utils/
+├── public/
+├── package.json
+└── README.md
+```
+
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ayushihck11234/CodeVerse.git
+```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+### 3. Install backend dependencies
+
+```bash
+cd server
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file inside the server folder and configure the required variables:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+```
+
+Add any other environment variables required by your application.
+
+### 5. Run the application
+
+Start the backend and frontend in separate terminals using their respective start commands.
+
+## Author
+
+Ayushi
